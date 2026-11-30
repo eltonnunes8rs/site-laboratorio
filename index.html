@@ -6,7 +6,10 @@
 <title>Laboratório Palma Sola | Exames laboratoriais em SC e PR</title>
 <meta name="description" content="Laboratório Palma Sola: exames laboratoriais com precisão e atendimento humanizado. Matriz em Palma Sola - SC e unidades no sudoeste do Paraná. Atendemos SUS, convênios e particular.">
 <meta name="theme-color" content="#1C8440">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C8440'/%3E%3Cpath d='M32 12c8 11 14 19 14 27a14 14 0 0 1-28 0c0-8 6-16 14-27z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 :root{
   --verde:#1C8440; --verde-esc:#01662D; --verde-claro:#E8F3EC; --verde-medio:#A4CAB4;
@@ -28,6 +31,8 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .topo{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--borda)}
 .topo .wrap{height:var(--topo);display:flex;align-items:center;gap:24px}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca img.selo-mini{height:52px;width:auto}
+.marca img.texto{height:40px;width:auto}
 .marca .selo{width:40px;height:40px;border-radius:11px;background:var(--verde);display:grid;place-items:center}
 .marca .selo svg{width:22px;height:22px;fill:#fff}
 .marca b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--texto-2);font-weight:600;line-height:1.1}
@@ -65,12 +70,13 @@ h1 em{font-style:normal;color:var(--verde)}
 .numeros strong{display:block;font-size:28px;color:var(--verde-esc);letter-spacing:-.01em}
 .numeros span{font-size:14px;color:var(--texto-2)}
 .hero-arte{position:relative;aspect-ratio:1/1;max-width:460px;justify-self:center;width:100%}
+.hero-arte .selo-grande{position:absolute;inset:4%;width:92%;height:92%;filter:drop-shadow(0 24px 40px rgba(1,102,45,.22))}
 .hero-arte .disco{position:absolute;inset:6%;border-radius:50%;background:linear-gradient(145deg,var(--verde) 0%,var(--verde-esc) 100%);box-shadow:0 30px 60px rgba(1,102,45,.25)}
 .hero-arte .disco svg{position:absolute;inset:22%;width:56%;height:56%}
 .flutua{position:absolute;background:#fff;border-radius:14px;box-shadow:var(--sombra);padding:12px 16px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
 .flutua small{display:block;font-weight:500;color:var(--texto-2);font-size:12px}
 .flutua .bola{width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
-.f1{left:-4%;top:14%}.f2{right:-2%;top:44%}.f3{left:6%;bottom:6%}
+.f1{left:-10%;top:0}.f2{right:-10%;top:4%}.f3{left:-10%;bottom:0}
 
 /* ---------- Diferenciais ---------- */
 .difs{padding:28px 0 8px}
@@ -219,10 +225,7 @@ footer p{font-size:14px;margin:14px 0 0;max-width:360px}
 
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Laboratório Palma Sola, início">
-      <span class="selo"><svg viewBox="0 0 24 24"><path d="M12 2.5c4 5.2 6.5 9 6.5 12a6.5 6.5 0 0 1-13 0c0-3 2.5-6.8 6.5-12z"/></svg></span>
-      <span><b>Laboratório</b><strong>PALMA SOLA</strong></span>
-    </a>
+    <a class="marca" href="#inicio" aria-label="Laboratório Palma Sola, início"><img class="selo-mini" src="img/logo-selo-mini.webp" alt="" width="52" height="52"><img class="texto" src="img/logo-texto.svg" alt="Laboratório Palma Sola" width="120" height="40"></a>
     <button class="abre-menu" id="abreMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#i-menu"/></svg></button>
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#inicio">Início</a>
@@ -252,13 +255,7 @@ footer p{font-size:14px;margin:14px 0 0;max-width:360px}
         </div>
       </div>
       <div class="hero-arte" aria-hidden="true">
-        <div class="disco">
-          <svg viewBox="0 0 120 120" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M44 14h32M50 14v34L28 92a8 8 0 0 0 7 12h50a8 8 0 0 0 7-12L70 48V14"/>
-            <path d="M36 78h48" opacity=".6"/>
-            <circle cx="54" cy="90" r="4" fill="#FFC700" stroke="none"/><circle cx="68" cy="84" r="3" fill="#fff" stroke="none" opacity=".8"/><circle cx="62" cy="96" r="2.5" fill="#fff" stroke="none" opacity=".6"/>
-          </svg>
-        </div>
+        <img class="selo-grande" src="img/logo-selo.webp" alt="Selo do Laboratório Palma Sola" width="640" height="640">
         <div class="flutua f1"><span class="bola" style="background:#E8F3EC;color:var(--verde)"><svg class="i"><use href="#i-escudo"/></svg></span><span>Precisão<small>controle de qualidade</small></span></div>
         <div class="flutua f2"><span class="bola" style="background:#E6F5FE;color:var(--azul)"><svg class="i"><use href="#i-doc"/></svg></span><span>Resultado<small>pela internet</small></span></div>
         <div class="flutua f3"><span class="bola" style="background:#FFF6D6;color:#B58A00"><svg class="i"><use href="#i-maos"/></svg></span><span>Atendimento<small>humanizado</small></span></div>
@@ -339,10 +336,7 @@ footer p{font-size:14px;margin:14px 0 0;max-width:360px}
   <div class="wrap">
     <div class="grade">
       <div>
-        <a class="marca" href="#inicio">
-          <span class="selo"><svg viewBox="0 0 24 24"><path d="M12 2.5c4 5.2 6.5 9 6.5 12a6.5 6.5 0 0 1-13 0c0-3 2.5-6.8 6.5-12z"/></svg></span>
-          <span><b>Laboratório</b><strong>PALMA SOLA</strong></span>
-        </a>
+        <a class="marca" href="#inicio" aria-label="Laboratório Palma Sola"><img class="selo-mini" src="img/logo-selo-mini.webp" alt="" width="64" height="64" style="height:64px"><img class="texto" src="img/logo-texto-branco.svg" alt="Laboratório Palma Sola" width="140" height="46" style="height:46px"></a>
         <p>Exames laboratoriais com precisão, confiança e atendimento humanizado. Atendemos SUS, convênios e particular.</p>
       </div>
       <div>
@@ -366,7 +360,7 @@ footer p{font-size:14px;margin:14px 0 0;max-width:360px}
 </footer>
 
 <script>
-var VERSAO = "2026-11-30.2";
+var VERSAO = "2026-11-30.5";
 var ICONES = { gota: "i-gota", check: "i-check", coracao: "i-coracao" };
 var CORES = ["c1", "c2", "c3"];
 
