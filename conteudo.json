@@ -1,0 +1,17 @@
+{
+  "versao_dados": "2026-11-30 exemplo",
+  "unidades": [
+    {"nome": "Palma Sola", "tag": "Matriz", "cidade_uf": "Palma Sola - SC", "endereco": "Avenida Crestani, 796 - Centro", "telefone": "(49) 99157-1915", "whatsapp": "5549991571915", "foto": ""},
+    {"nome": "Flor da Serra do Sul", "tag": "", "cidade_uf": "Flor da Serra do Sul - PR", "endereco": "Rua João Arisi, 157 - Centro", "telefone": "(46) 98832-2652", "whatsapp": "5546988322652", "foto": ""},
+    {"nome": "Salgado Filho", "tag": "", "cidade_uf": "Salgado Filho - PR", "endereco": "Rua Vitorio Scatola, 80 - Centro", "telefone": "(46) 3564-1396", "whatsapp": "", "foto": ""},
+    {"nome": "Manfrinópolis", "tag": "", "cidade_uf": "Manfrinópolis - PR", "endereco": "Avenida São Cristóvão - Centro", "telefone": "(46) 98421-0036", "whatsapp": "5546984210036", "foto": ""},
+    {"nome": "Francisco Beltrão - São Miguel", "tag": "", "cidade_uf": "Francisco Beltrão - PR", "endereco": "Rua Santa Maria Goretti, 407", "telefone": "(46) 98800-5881", "whatsapp": "5546988005881", "foto": ""},
+    {"nome": "Capanema", "tag": "", "cidade_uf": "Capanema - PR", "endereco": "Rua Otávio Francisco de Mattos, 03 - Centro", "telefone": "(46) 98812-5803", "whatsapp": "5546988125803", "foto": ""},
+    {"nome": "Francisco Beltrão - São Cristóvão", "tag": "", "cidade_uf": "Francisco Beltrão - PR", "endereco": "Rua Luiz Antonio Faedo, 1851", "telefone": "(46) 99135-6543", "whatsapp": "5546991356543", "foto": ""}
+  ],
+  "promocoes": [
+    {"titulo": "Tipo Sanguíneo e Fator RH", "selo": "Sua segurança", "icone": "gota", "texto": "Saber o seu tipo sanguíneo é fundamental para agilizar o atendimento médico em emergências e pode salvar sua vida. Se você ainda não sabe a sua tipagem, agende o teste com a equipe do Laboratório Palma Sola.", "preco": null, "exames": "", "imagem": ""},
+    {"titulo": "Check-up", "selo": "21 exames", "icone": "check", "texto": "Algumas doenças não apresentam sintomas e só são descobertas em exames periódicos. Mesmo sem doença diagnosticada ou histórico familiar, o check-up regular ajuda a manter o bem-estar e a identificar cedo a necessidade de tratamento ou de mudar hábitos.", "preco": 200, "exames": "", "imagem": ""},
+    {"titulo": "Hipertensão e Diabetes", "selo": "Painel completo", "icone": "coracao", "texto": "No Brasil, a hipertensão e o diabetes estão entre as principais causas de mortalidade e de internações. Este painel ajuda você e seu médico a identificar a necessidade de tratamento ou de mudanças nos hábitos de vida.", "preco": 130, "exames": "Hemograma, Hemoglobina Glicada, Glicemia, Triglicerídeos, PCR Quantitativo, Sódio, Potássio, Colesterol Total, HDL, LDL, VLDL, Microalbuminúria, Ureia, Creatinina", "imagem": ""}
+  ]
+}

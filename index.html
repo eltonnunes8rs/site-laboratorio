@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratório Palma Sola | Exames laboratoriais em SC e PR</title>
+<meta name="description" content="Laboratório Palma Sola: exames laboratoriais com precisão e atendimento humanizado. Matriz em Palma Sola - SC e unidades no sudoeste do Paraná. Atendemos SUS, convênios e particular.">
+<meta name="theme-color" content="#1C8440">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C8440'/%3E%3Cpath d='M32 12c8 11 14 19 14 27a14 14 0 0 1-28 0c0-8 6-16 14-27z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --verde:#1C8440; --verde-esc:#01662D; --verde-claro:#E8F3EC; --verde-medio:#A4CAB4;
+  --amarelo:#FFC700; --laranja:#FAB515; --azul:#009EF7;
+  --texto:#252525; --texto-2:#5A6470; --fundo:#FFFFFF; --fundo-2:#F6F8F7; --borda:#E3E8E5;
+  --raio:16px; --sombra:0 1px 2px rgba(16,40,24,.06),0 8px 24px rgba(16,40,24,.08);
+  --topo:72px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--topo) + 12px)}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--texto);background:var(--fundo);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- Topo fixo ---------- */
+.topo{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--borda)}
+.topo .wrap{height:var(--topo);display:flex;align-items:center;gap:24px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca .selo{width:40px;height:40px;border-radius:11px;background:var(--verde);display:grid;place-items:center}
+.marca .selo svg{width:22px;height:22px;fill:#fff}
+.marca b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--texto-2);font-weight:600;line-height:1.1}
+.marca strong{display:block;font-size:19px;letter-spacing:.02em;color:var(--verde-esc);line-height:1.1}
+.menu{display:flex;gap:4px;margin-left:auto;align-items:center}
+.menu a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:10px;color:var(--texto)}
+.menu a:hover{background:var(--verde-claro);color:var(--verde-esc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;font-size:15px;padding:12px 20px;border-radius:12px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s;min-height:46px}
+.btn:active{transform:translateY(1px)}
+.btn-verde{background:var(--verde);color:#fff}
+.btn-verde:hover{background:var(--verde-esc)}
+.btn-amarelo{background:var(--amarelo);color:#1d1d1d}
+.btn-amarelo:hover{background:#f2bb00}
+.btn-claro{background:#fff;color:var(--verde-esc);box-shadow:inset 0 0 0 1.5px var(--verde-medio)}
+.btn-claro:hover{box-shadow:inset 0 0 0 1.5px var(--verde)}
+.btn-zap{background:#1FAF55;color:#fff}
+.btn-zap:hover{background:#178f45}
+.menu .btn{margin-left:8px;padding:10px 16px;min-height:42px;color:#fff}
+.menu .btn:hover{background:var(--verde-esc);color:#fff}
+.abre-menu{display:none;margin-left:auto;background:none;border:0;padding:10px;border-radius:10px;cursor:pointer;color:var(--texto)}
+.abre-menu svg{width:26px;height:26px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#F2F9F4 0%,#FFFFFF 55%)}
+.hero::before{content:"";position:absolute;right:-180px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(28,132,64,.14),rgba(28,132,64,0) 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:80px}
+.etiqueta{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--borda);border-radius:99px;padding:6px 14px 6px 8px;font-size:13px;font-weight:600;color:var(--verde-esc)}
+.etiqueta i{width:8px;height:8px;border-radius:50%;background:var(--verde);box-shadow:0 0 0 4px rgba(28,132,64,.15);margin-left:6px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.02em;margin:18px 0 18px;color:#14251a}
+h1 em{font-style:normal;color:var(--verde)}
+.hero p.lead{font-size:18px;color:var(--texto-2);max-width:560px;margin:0 0 28px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.numeros{display:flex;gap:32px;margin-top:40px;flex-wrap:wrap}
+.numeros div{min-width:110px}
+.numeros strong{display:block;font-size:28px;color:var(--verde-esc);letter-spacing:-.01em}
+.numeros span{font-size:14px;color:var(--texto-2)}
+.hero-arte{position:relative;aspect-ratio:1/1;max-width:460px;justify-self:center;width:100%}
+.hero-arte .disco{position:absolute;inset:6%;border-radius:50%;background:linear-gradient(145deg,var(--verde) 0%,var(--verde-esc) 100%);box-shadow:0 30px 60px rgba(1,102,45,.25)}
+.hero-arte .disco svg{position:absolute;inset:22%;width:56%;height:56%}
+.flutua{position:absolute;background:#fff;border-radius:14px;box-shadow:var(--sombra);padding:12px 16px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.flutua small{display:block;font-weight:500;color:var(--texto-2);font-size:12px}
+.flutua .bola{width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
+.f1{left:-4%;top:14%}.f2{right:-2%;top:44%}.f3{left:6%;bottom:6%}
+
+/* ---------- Diferenciais ---------- */
+.difs{padding:28px 0 8px}
+.difs .grade{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-56px;position:relative}
+.dif{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:20px;box-shadow:var(--sombra)}
+.dif .ic{width:44px;height:44px;border-radius:12px;background:var(--verde-claro);color:var(--verde);display:grid;place-items:center;margin-bottom:12px}
+.dif h3{font-size:16px;margin:0 0 4px}
+.dif p{font-size:14px;color:var(--texto-2);margin:0}
+
+/* ---------- Seções ---------- */
+section.bloco{padding:80px 0}
+.cab{max-width:640px;margin-bottom:36px}
+.cab small{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--verde)}
+.cab h2{font-size:clamp(28px,3.4vw,38px);letter-spacing:-.015em;line-height:1.15;margin:8px 0 10px;color:#14251a}
+.cab p{color:var(--texto-2);margin:0;font-size:17px}
+
+/* ---------- Unidades ---------- */
+#unidades{background:var(--fundo-2)}
+.unidades{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.uni{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.uni:hover{box-shadow:var(--sombra);transform:translateY(-2px)}
+.uni .foto{height:120px;position:relative;background:linear-gradient(135deg,var(--verde) 0%,var(--verde-esc) 100%);overflow:hidden}
+.uni .foto img{width:100%;height:100%;object-fit:cover}
+.uni .foto svg.fundo{position:absolute;right:-14px;bottom:-18px;width:130px;height:130px;opacity:.16;fill:#fff}
+.uni .foto .nome{position:absolute;left:16px;right:16px;bottom:14px;color:#fff;font-weight:700;font-size:18px;line-height:1.2;text-shadow:0 1px 2px rgba(0,0,0,.2)}
+.uni .foto .tag{position:absolute;left:16px;top:14px;background:var(--amarelo);color:#1d1d1d;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px}
+.uni .info{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.linha{display:flex;gap:10px;font-size:14px;color:var(--texto-2);align-items:flex-start}
+.linha svg{color:var(--verde);margin-top:1px;width:18px;height:18px}
+.linha a{text-decoration:none}
+.linha a:hover{color:var(--verde-esc);text-decoration:underline}
+.uni .bts{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:6px}
+.uni .bts .btn{flex:1;font-size:14px;padding:10px 8px;min-height:42px;white-space:nowrap;gap:6px}
+.uni .bts .btn svg{width:18px;height:18px}
+
+/* ---------- Promoções ---------- */
+.promos{display:flex;flex-direction:column;gap:28px}
+.promo{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border:1px solid var(--borda);border-radius:24px;overflow:hidden}
+.promo.dir .arte{order:2}
+.promo .arte{min-height:320px;position:relative;display:grid;place-items:center;padding:32px;color:#fff}
+.promo .arte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.promo .arte.c1{background:linear-gradient(140deg,#C62F3B,#8E1C2A)}
+.promo .arte.c2{background:linear-gradient(140deg,var(--verde),var(--verde-esc))}
+.promo .arte.c3{background:linear-gradient(140deg,#0B7FD0,#0A4F8C)}
+.promo .arte .grande{width:120px;height:120px;border-radius:30px;background:rgba(255,255,255,.14);display:grid;place-items:center;margin:0 auto 18px}
+.promo .arte .grande svg{width:64px;height:64px;stroke:#fff;fill:none;stroke-width:1.6}
+.promo .arte .preco{text-align:center}
+.promo .arte .preco small{display:block;font-size:14px;opacity:.85}
+.promo .arte .preco strong{font-size:48px;letter-spacing:-.02em;line-height:1}
+.promo .arte .preco strong sup{font-size:20px;vertical-align:top;margin-right:4px;position:relative;top:8px}
+.promo .txt{padding:40px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.promo .selo{align-self:flex-start;background:var(--verde-claro);color:var(--verde-esc);font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px}
+.promo h3{font-size:28px;margin:0;letter-spacing:-.01em;color:#14251a}
+.promo p{margin:0;color:var(--texto-2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--fundo-2);border:1px solid var(--borda);padding:4px 10px;border-radius:99px}
+
+/* ---------- Orçamento ---------- */
+#orcamento .caixa{background:linear-gradient(135deg,var(--verde-esc),var(--verde));border-radius:28px;color:#fff;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+#orcamento .caixa::after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.06)}
+#orcamento h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 12px;letter-spacing:-.015em;line-height:1.15}
+#orcamento p{margin:0;opacity:.9;font-size:17px}
+#orcamento ol{margin:20px 0 0;padding-left:20px;opacity:.95}
+#orcamento ol li{margin:6px 0}
+.form{background:#fff;color:var(--texto);border-radius:20px;padding:24px;position:relative;z-index:1;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+.form label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
+.form select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--borda);background:#fff;color:var(--texto);margin-bottom:16px}
+.form select:focus{outline:none;border-color:var(--verde);box-shadow:0 0 0 4px rgba(28,132,64,.15)}
+.form .btn{width:100%}
+.form small{display:block;margin-top:12px;font-size:13px;color:var(--texto-2);text-align:center}
+
+/* ---------- Resultado ---------- */
+.resultado{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;background:var(--fundo-2);border:1px solid var(--borda);border-radius:24px;padding:32px}
+.resultado .ic{width:64px;height:64px;border-radius:18px;background:var(--azul);color:#fff;display:grid;place-items:center}
+.resultado .ic svg{width:32px;height:32px}
+.resultado h2{margin:0 0 4px;font-size:24px}
+.resultado p{margin:0;color:var(--texto-2)}
+
+/* ---------- Rodapé ---------- */
+footer{background:#0E2416;color:#C9D6CE;padding:56px 0 28px;margin-top:80px}
+footer .grade{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer .marca strong{color:#fff}
+footer .marca b{color:#9FB5A7}
+footer h4{color:#fff;font-size:15px;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;font-size:14px}
+footer li{margin:6px 0}
+footer a{text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer p{font-size:14px;margin:14px 0 0;max-width:360px}
+.base{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#8DA396}
+
+.aviso{background:#FFF8DB;border:1px solid #F3DE8A;color:#5C4A00;border-radius:12px;padding:12px 16px;font-size:14px}
+
+/* ---------- Responsivo ---------- */
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:72px}
+  .hero-arte{max-width:340px}
+  .difs .grade{grid-template-columns:repeat(2,1fr)}
+  .promo,.promo.dir{grid-template-columns:1fr}
+  .promo.dir .arte{order:0}
+  .promo .arte{min-height:240px}
+  #orcamento .caixa{grid-template-columns:1fr;padding:32px}
+  footer .grade{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .menu{display:none;position:absolute;top:var(--topo);left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 16px 20px;border-bottom:1px solid var(--borda);box-shadow:0 12px 24px rgba(0,0,0,.08);gap:2px}
+  .menu.aberto{display:flex}
+  .menu a{padding:14px 12px;font-size:16px}
+  .menu .btn{margin:8px 0 0}
+  .abre-menu{display:block}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .difs .grade{grid-template-columns:1fr;margin-top:-48px}
+  .hero-arte{display:none}
+  .numeros{gap:20px}
+  .promo .txt{padding:24px}
+  .resultado{grid-template-columns:1fr;text-align:left;padding:24px}
+  footer .grade{grid-template-columns:1fr}
+  section.bloco{padding:56px 0}
+  .acoes .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-gota" viewBox="0 0 24 24"><path d="M12 2.5c4 5.2 6.5 9 6.5 12a6.5 6.5 0 0 1-13 0c0-3 2.5-6.8 6.5-12z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-fone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 2.5 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h.01M12 18h4"/></symbol>
+  <symbol id="i-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-maos" viewBox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-micro" viewBox="0 0 24 24"><path d="M6 18h12M8 21h8M14 3l3 3-6 6-3-3zM12 12l-3 6M16.5 9.5A5 5 0 0 1 18 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 3v2h8V3M8.5 12.5l2.2 2.2 4.8-4.8"/></symbol>
+  <symbol id="i-coracao" viewBox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/><path d="M3.5 12h4l1.5-3 3 6 1.5-3h7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-fecha" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-externo" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Laboratório Palma Sola, início">
+      <span class="selo"><svg viewBox="0 0 24 24"><path d="M12 2.5c4 5.2 6.5 9 6.5 12a6.5 6.5 0 0 1-13 0c0-3 2.5-6.8 6.5-12z"/></svg></span>
+      <span><b>Laboratório</b><strong>PALMA SOLA</strong></span>
+    </a>
+    <button class="abre-menu" id="abreMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#i-menu"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#inicio">Início</a>
+      <a href="#unidades">Unidades</a>
+      <a href="#exames">Exames</a>
+      <a href="#orcamento">Orçamento</a>
+      <a class="btn btn-verde" href="https://web23.concentsistemas.com.br/" target="_blank" rel="noopener"><svg class="i"><use href="#i-doc"/></svg>Resultado On-line</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="etiqueta"><i></i>Atendemos SUS, convênios e particular</span>
+        <h1>Exames laboratoriais <em>perto de você.</em></h1>
+        <p class="lead">No Laboratório Palma Sola, nossa missão é oferecer resultados com precisão, confiança e atendimento humanizado. Com unidades bem localizadas, levamos tecnologia e profissionais qualificados para cuidar de você e da sua família.</p>
+        <div class="acoes">
+          <a class="btn btn-amarelo" href="#orcamento"><svg class="i"><use href="#i-calc"/></svg>Fazer orçamento</a>
+          <a class="btn btn-claro" href="https://web23.concentsistemas.com.br/" target="_blank" rel="noopener"><svg class="i"><use href="#i-doc"/></svg>Ver meu resultado</a>
+        </div>
+        <div class="numeros">
+          <div><strong id="nUnidades">7</strong><span>unidades</span></div>
+          <div><strong>SC e PR</strong><span>matriz em Palma Sola</span></div>
+          <div><strong>On-line</strong><span>resultados pela internet</span></div>
+        </div>
+      </div>
+      <div class="hero-arte" aria-hidden="true">
+        <div class="disco">
+          <svg viewBox="0 0 120 120" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M44 14h32M50 14v34L28 92a8 8 0 0 0 7 12h50a8 8 0 0 0 7-12L70 48V14"/>
+            <path d="M36 78h48" opacity=".6"/>
+            <circle cx="54" cy="90" r="4" fill="#FFC700" stroke="none"/><circle cx="68" cy="84" r="3" fill="#fff" stroke="none" opacity=".8"/><circle cx="62" cy="96" r="2.5" fill="#fff" stroke="none" opacity=".6"/>
+          </svg>
+        </div>
+        <div class="flutua f1"><span class="bola" style="background:#E8F3EC;color:var(--verde)"><svg class="i"><use href="#i-escudo"/></svg></span><span>Precisão<small>controle de qualidade</small></span></div>
+        <div class="flutua f2"><span class="bola" style="background:#E6F5FE;color:var(--azul)"><svg class="i"><use href="#i-doc"/></svg></span><span>Resultado<small>pela internet</small></span></div>
+        <div class="flutua f3"><span class="bola" style="background:#FFF6D6;color:#B58A00"><svg class="i"><use href="#i-maos"/></svg></span><span>Atendimento<small>humanizado</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="difs" aria-label="Diferenciais">
+    <div class="wrap">
+      <div class="grade">
+        <div class="dif"><div class="ic"><svg class="i"><use href="#i-alvo"/></svg></div><h3>Precisão</h3><p>Resultados confiáveis, com tecnologia e equipe qualificada.</p></div>
+        <div class="dif"><div class="ic"><svg class="i"><use href="#i-maos"/></svg></div><h3>Atendimento humanizado</h3><p>Cuidado com você e sua família em cada coleta.</p></div>
+        <div class="dif"><div class="ic"><svg class="i"><use href="#i-escudo"/></svg></div><h3>SUS e convênios</h3><p>Atendemos pelo SUS, convênios e particular, com os melhores preços.</p></div>
+        <div class="dif"><div class="ic"><svg class="i"><use href="#i-doc"/></svg></div><h3>Resultado on-line</h3><p>Consulte seus exames de onde estiver.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="unidades">
+    <div class="wrap">
+      <div class="cab">
+        <small>Unidades de atendimento</small>
+        <h2>Escolha a unidade mais perto de você</h2>
+        <p>Matriz em Palma Sola - SC e unidades no sudoeste do Paraná. Fale direto com a unidade pelo WhatsApp.</p>
+      </div>
+      <div class="unidades" id="listaUnidades" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="bloco" id="exames">
+    <div class="wrap">
+      <div class="cab">
+        <small>Exames e pacotes</small>
+        <h2>Cuide da sua saúde com a gente</h2>
+        <p>Pacotes pensados para a prevenção. Fale com a unidade para agendar ou tirar dúvidas.</p>
+      </div>
+      <div class="promos" id="listaPromos"></div>
+    </div>
+  </section>
+
+  <section class="bloco" id="orcamento" style="padding-top:0">
+    <div class="wrap">
+      <div class="caixa">
+        <div>
+          <h2>Faça seu orçamento em poucos minutos</h2>
+          <p>Mande a lista de exames ou a foto do pedido médico pelo WhatsApp e receba o valor.</p>
+          <ol>
+            <li>Escolha a unidade.</li>
+            <li>Toque em "Pedir orçamento".</li>
+            <li>Envie a foto do pedido médico ou digite os exames.</li>
+          </ol>
+        </div>
+        <form class="form" id="formOrc" onsubmit="return pedirOrcamento(event)">
+          <label for="selUnidade">Unidade de atendimento</label>
+          <select id="selUnidade" required><option value="">Carregando…</option></select>
+          <button class="btn btn-zap" type="submit"><svg class="i"><use href="#i-zap"/></svg>Pedir orçamento</button>
+          <small>Abre o WhatsApp da unidade com a mensagem pronta.</small>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" style="padding-top:0">
+    <div class="wrap">
+      <div class="resultado">
+        <div class="ic"><svg class="i"><use href="#i-doc"/></svg></div>
+        <div>
+          <h2>Resultado On-line</h2>
+          <p>Acesse seus exames com o usuário e a senha entregues na coleta.</p>
+        </div>
+        <a class="btn btn-verde" href="https://web23.concentsistemas.com.br/" target="_blank" rel="noopener">Acessar resultados<svg class="i"><use href="#i-externo"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grade">
+      <div>
+        <a class="marca" href="#inicio">
+          <span class="selo"><svg viewBox="0 0 24 24"><path d="M12 2.5c4 5.2 6.5 9 6.5 12a6.5 6.5 0 0 1-13 0c0-3 2.5-6.8 6.5-12z"/></svg></span>
+          <span><b>Laboratório</b><strong>PALMA SOLA</strong></span>
+        </a>
+        <p>Exames laboratoriais com precisão, confiança e atendimento humanizado. Atendemos SUS, convênios e particular.</p>
+      </div>
+      <div>
+        <h4>Unidades</h4>
+        <ul id="rodapeUnidades"></ul>
+      </div>
+      <div>
+        <h4>Acesso rápido</h4>
+        <ul>
+          <li><a href="#orcamento">Orçamento</a></li>
+          <li><a href="#exames">Exames e pacotes</a></li>
+          <li><a href="https://web23.concentsistemas.com.br/" target="_blank" rel="noopener">Resultado On-line</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>© <span id="ano"></span> Laboratório Palma Sola</span>
+      <span>Versão <span id="versao"></span></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+var VERSAO = "2026-11-30.1";
+var ICONES = { gota: "i-gota", check: "i-check", coracao: "i-coracao" };
+var CORES = ["c1", "c2", "c3"];
+
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+function soDigitos(s) { return String(s || "").replace(/\D/g, ""); }
+function linkZap(num, msg) { return "https://wa.me/" + soDigitos(num) + (msg ? "?text=" + encodeURIComponent(msg) : ""); }
+function linkMapa(u) { return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Laboratório Palma Sola, " + u.endereco + ", " + u.cidade_uf); }
+function reais(v) { return Number(v).toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+function ic(id) { return '<svg class="i"><use href="#' + id + '"/></svg>'; }
+
+function desenhaUnidades(lista) {
+  var h = lista.map(function (u) {
+    var foto = u.foto ? '<img src="img/' + esc(u.foto) + '" alt="Fachada da unidade ' + esc(u.nome) + '" loading="lazy">'
+      : '<svg class="fundo" viewBox="0 0 24 24"><path d="M12 2.5c4 5.2 6.5 9 6.5 12a6.5 6.5 0 0 1-13 0c0-3 2.5-6.8 6.5-12z"/></svg>';
+    var tel = soDigitos(u.telefone);
+    return '<article class="uni">' +
+      '<div class="foto">' + foto + (u.tag ? '<span class="tag">' + esc(u.tag) + '</span>' : '') + '<span class="nome">' + esc(u.nome) + '</span></div>' +
+      '<div class="info">' +
+        '<div class="linha">' + ic("i-pin") + '<span>' + esc(u.endereco) + '<br>' + esc(u.cidade_uf) + '</span></div>' +
+        (u.telefone ? '<div class="linha">' + ic("i-fone") + '<a href="tel:+55' + tel + '">' + esc(u.telefone) + '</a></div>' : '') +
+        '<div class="bts">' +
+          (u.whatsapp ? '<a class="btn btn-zap" href="' + esc(linkZap(u.whatsapp, "Olá! Vim pelo site do Laboratório Palma Sola.")) + '" target="_blank" rel="noopener">' + ic("i-zap") + 'WhatsApp</a>'
+                      : '<a class="btn btn-verde" href="tel:+55' + tel + '">' + ic("i-fone") + 'Ligar</a>') +
+          '<a class="btn btn-claro" href="' + esc(linkMapa(u)) + '" target="_blank" rel="noopener">' + ic("i-mapa") + 'Como chegar</a>' +
+        '</div>' +
+      '</div></article>';
+  }).join("");
+  document.getElementById("listaUnidades").innerHTML = h;
+  document.getElementById("nUnidades").textContent = lista.length;
+  document.getElementById("rodapeUnidades").innerHTML = lista.map(function (u) {
+    return '<li>' + esc(u.nome) + (u.telefone ? ' · ' + esc(u.telefone) : '') + '</li>';
+  }).join("");
+  var sel = document.getElementById("selUnidade");
+  sel.innerHTML = '<option value="">Selecione a unidade</option>' + lista.map(function (u, i) {
+    return '<option value="' + i + '">' + esc(u.nome) + '</option>';
+  }).join("");
+}
+
+function desenhaPromos(lista) {
+  var zap = (DADOS.unidades.filter(function (u) { return u.whatsapp; })[0] || {}).whatsapp;
+  document.getElementById("listaPromos").innerHTML = lista.map(function (p, i) {
+    var arte = p.imagem ? '<img src="img/' + esc(p.imagem) + '" alt="' + esc(p.titulo) + '" loading="lazy">'
+      : '<div><div class="grande"><svg><use href="#' + (ICONES[p.icone] || "i-micro") + '"/></svg></div>' +
+        (p.preco != null ? '<div class="preco"><small>a partir de</small><strong><sup>R$</sup>' + reais(p.preco) + '</strong></div>' : '') + '</div>';
+    var chips = p.exames ? '<div class="chips">' + p.exames.split(",").map(function (e) { return '<span>' + esc(e.trim()) + '</span>'; }).join("") + '</div>' : '';
+    var preco = p.preco != null ? '<p><strong style="color:#14251a;font-size:18px">R$ ' + reais(p.preco) + '</strong></p>' : '';
+    return '<article class="promo' + (i % 2 ? ' dir' : '') + '">' +
+      '<div class="arte ' + CORES[i % CORES.length] + '">' + arte + '</div>' +
+      '<div class="txt">' + (p.selo ? '<span class="selo">' + esc(p.selo) + '</span>' : '') +
+        '<h3>' + esc(p.titulo) + '</h3><p>' + esc(p.texto) + '</p>' + chips + preco +
+        '<div class="acoes">' +
+          (zap ? '<a class="btn btn-amarelo" href="' + esc(linkZap(zap, "Olá! Quero saber mais sobre: " + p.titulo)) + '" target="_blank" rel="noopener">' + ic("i-zap") + 'Quero saber mais</a>' : '') +
+        '</div>' +
+      '</div></article>';
+  }).join("");
+}
+
+var DADOS = { unidades: [], promocoes: [] };
+function aplica(d) {
+  DADOS = d;
+  try { desenhaUnidades(d.unidades || []); desenhaPromos(d.promocoes || []); }
+  catch (e) { mostraErro(); }
+}
+function mostraErro() {
+  document.getElementById("listaUnidades").innerHTML = '<p class="aviso">Não conseguimos carregar as unidades agora. Atualize a página em instantes.</p>';
+}
+function carrega(tentativa) {
+  fetch("conteudo.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(aplica)
+    .catch(function () { if (!tentativa) setTimeout(function () { carrega(1); }, 1000); else mostraErro(); });
+}
+
+function pedirOrcamento(ev) {
+  ev.preventDefault();
+  var u = DADOS.unidades[document.getElementById("selUnidade").value];
+  if (!u) return false;
+  var num = u.whatsapp || (DADOS.unidades[0] || {}).whatsapp;
+  var msg = "Olá! Quero um orçamento de exames na unidade " + u.nome + ". Vou mandar a foto do pedido médico.";
+  window.open(linkZap(num, msg), "_blank", "noopener");
+  return false;
+}
+
+(function () {
+  var b = document.getElementById("abreMenu"), m = document.getElementById("menu");
+  b.addEventListener("click", function () {
+    var aberto = m.classList.toggle("aberto");
+    b.setAttribute("aria-expanded", aberto);
+    b.innerHTML = ic(aberto ? "i-fecha" : "i-menu");
+  });
+  m.addEventListener("click", function (e) { if (e.target.closest("a")) { m.classList.remove("aberto"); b.setAttribute("aria-expanded", "false"); b.innerHTML = ic("i-menu"); } });
+  document.getElementById("versao").textContent = VERSAO;
+  document.getElementById("ano").textContent = new Date().getFullYear();
+  carrega(0);
+})();
+</script>
+</body>
+</html>
