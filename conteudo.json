@@ -6,38 +6,279 @@
     "instagram": "laboratoriopalmasola"
   },
   "avisos": [
-    {"ativo": false, "titulo": "Aviso de feriado", "texto": "O Laboratório Palma Sola estará fechado no dia 02/11. Retornamos às atividades normais no dia 03/11."}
+    {
+      "ativo": false,
+      "titulo": "Aviso de feriado",
+      "texto": "O Laboratório Palma Sola estará fechado no dia 02/11. Retornamos às atividades normais no dia 03/11."
+    }
+  ],
+  "carrossel": [
+    {
+      "foto": "",
+      "legenda": "Nossa equipe",
+      "alt": "Equipe do Laboratório Palma Sola"
+    },
+    {
+      "foto": "",
+      "legenda": "Coleta com conforto",
+      "alt": "Coleta de exames"
+    },
+    {
+      "foto": "",
+      "legenda": "Equipamentos modernos",
+      "alt": "Equipamentos do laboratório"
+    },
+    {
+      "foto": "",
+      "legenda": "Nossas unidades",
+      "alt": "Fachada de uma unidade"
+    }
   ],
   "unidades": [
-    {"nome": "Palma Sola", "uf": "SC", "tag": "Matriz", "endereco": "Avenida Crestani, 796 - Centro", "cidade": "Palma Sola", "telefone": "(49) 99157-1915", "whatsapp": "5549991571915", "foto": ""},
-    {"nome": "Flor da Serra do Sul", "uf": "PR", "tag": "", "endereco": "Rua João Arisi, 157 - Centro", "cidade": "Flor da Serra do Sul", "telefone": "(46) 98832-2652", "whatsapp": "5546988322652", "foto": ""},
-    {"nome": "Salgado Filho", "uf": "PR", "tag": "", "endereco": "Rua Vitorio Scatola, 80 - Centro", "cidade": "Salgado Filho", "telefone": "(46) 3564-1396", "whatsapp": "", "foto": ""},
-    {"nome": "Manfrinópolis", "uf": "PR", "tag": "", "endereco": "Avenida São Cristóvão - Centro", "cidade": "Manfrinópolis", "telefone": "(46) 98421-0036", "whatsapp": "5546984210036", "foto": ""},
-    {"nome": "Francisco Beltrão - São Miguel", "uf": "PR", "tag": "", "endereco": "Rua Santa Maria Goretti, 407", "cidade": "Francisco Beltrão", "telefone": "(46) 98800-5881", "whatsapp": "5546988005881", "foto": ""},
-    {"nome": "Capanema", "uf": "PR", "tag": "", "endereco": "Rua Otávio Francisco de Mattos, 03 - Centro", "cidade": "Capanema", "telefone": "(46) 98812-5803", "whatsapp": "5546988125803", "foto": ""},
-    {"nome": "Francisco Beltrão - Industrial", "uf": "PR", "tag": "", "endereco": "Rua Luiz Antonio Faedo, 1851", "cidade": "Francisco Beltrão", "telefone": "(46) 99135-6543", "whatsapp": "5546991356543", "foto": ""}
+    {
+      "nome": "Palma Sola",
+      "uf": "SC",
+      "tag": "Matriz",
+      "endereco": "Avenida Crestani, 796 - Centro",
+      "cidade": "Palma Sola",
+      "telefone": "(49) 99157-1915",
+      "whatsapp": "5549991571915",
+      "foto": ""
+    },
+    {
+      "nome": "Flor da Serra do Sul",
+      "uf": "PR",
+      "tag": "",
+      "endereco": "Rua João Arisi, 157 - Centro",
+      "cidade": "Flor da Serra do Sul",
+      "telefone": "(46) 98832-2652",
+      "whatsapp": "5546988322652",
+      "foto": ""
+    },
+    {
+      "nome": "Salgado Filho",
+      "uf": "PR",
+      "tag": "",
+      "endereco": "Rua Vitorio Scatola, 80 - Centro",
+      "cidade": "Salgado Filho",
+      "telefone": "(46) 3564-1396",
+      "whatsapp": "",
+      "foto": ""
+    },
+    {
+      "nome": "Manfrinópolis",
+      "uf": "PR",
+      "tag": "",
+      "endereco": "Avenida São Cristóvão - Centro",
+      "cidade": "Manfrinópolis",
+      "telefone": "(46) 98421-0036",
+      "whatsapp": "5546984210036",
+      "foto": ""
+    },
+    {
+      "nome": "Francisco Beltrão - São Miguel",
+      "uf": "PR",
+      "tag": "",
+      "endereco": "Rua Santa Maria Goretti, 407",
+      "cidade": "Francisco Beltrão",
+      "telefone": "(46) 98800-5881",
+      "whatsapp": "5546988005881",
+      "foto": ""
+    },
+    {
+      "nome": "Capanema",
+      "uf": "PR",
+      "tag": "",
+      "endereco": "Rua Otávio Francisco de Mattos, 03 - Centro",
+      "cidade": "Capanema",
+      "telefone": "(46) 98812-5803",
+      "whatsapp": "5546988125803",
+      "foto": ""
+    },
+    {
+      "nome": "Francisco Beltrão - Industrial",
+      "uf": "PR",
+      "tag": "",
+      "endereco": "Rua Luiz Antonio Faedo, 1851",
+      "cidade": "Francisco Beltrão",
+      "telefone": "(46) 99135-6543",
+      "whatsapp": "5546991356543",
+      "foto": ""
+    }
   ],
   "pacotes": [
-    {"tema": "verde", "selo": "Pacote", "titulo": "Check-up", "subtitulo": "Prevenção em dia", "texto": "Algumas doenças não dão sintomas e só aparecem nos exames de rotina.", "preco": 200, "qtd": "21 exames", "exames": [], "foto": ""},
-    {"tema": "verde", "selo": "Pacote", "titulo": "Hipertensão e Diabetes", "subtitulo": "Coração e glicose sob controle", "texto": "Painel para você e seu médico acompanharem pressão, glicose e rins.", "preco": 130, "qtd": "", "exames": ["Hemograma", "Hemoglobina Glicada", "Glicemia", "Triglicerídeos", "PCR Quantitativo", "Sódio", "Potássio", "Colesterol Total", "HDL, LDL e VLDL", "Microalbuminúria", "Ureia", "Creatinina"], "foto": ""},
-    {"tema": "azul", "selo": "Novembro Azul", "titulo": "Saúde também é coisa de homem!", "subtitulo": "Pacote Novembro Azul", "texto": "Exames que todo homem deveria fazer.", "preco": 200, "qtd": "", "exames": ["PSA total", "PSA livre", "Hemograma completo", "Glicemia de jejum", "Colesterol total, HDL, LDL e VLDL", "Triglicerídeos", "Ureia", "Creatinina", "Testosterona total e livre", "SHBG"], "foto": ""},
-    {"tema": "rosa", "selo": "Outubro Rosa", "titulo": "Cuidar de você também é prevenção", "subtitulo": "Pacote Outubro Rosa", "texto": "Pacote completo de exames para a saúde da mulher.", "preco": 300, "qtd": "", "exames": ["Hemograma", "Ferritina", "Glicose", "Hemoglobina Glicada", "Perfil lipídico", "TSH e T4 Livre", "Creatinina", "TGO e TGP", "Vitamina D e B12", "Cálcio", "CA 15-3"], "foto": ""},
-    {"tema": "amarelo", "selo": "Setembro Amarelo", "titulo": "Cuidar é viver", "subtitulo": "Saúde mental também se cuida com exames", "texto": "", "preco": 250, "qtd": "", "exames": ["TSH, T4 Livre e T3", "Cortisol", "Testosterona", "Vitaminas B12, B9 e D", "Ferro e Ferritina", "Hemograma completo", "Glicose", "PCR"], "foto": ""},
-    {"tema": "verde", "selo": "Exame", "titulo": "Toxicológico", "subtitulo": "Resultado liberado em 48h", "texto": "Precisa do exame toxicológico? Conte com o Laboratório Palma Sola.", "preco": 115, "qtd": "", "exames": [], "foto": ""}
+    {
+      "tema": "verde",
+      "selo": "Pacote",
+      "titulo": "Check-up",
+      "subtitulo": "Prevenção em dia",
+      "texto": "Algumas doenças não dão sintomas e só aparecem nos exames de rotina.",
+      "preco": 200,
+      "qtd": "21 exames",
+      "exames": [],
+      "foto": ""
+    },
+    {
+      "tema": "verde",
+      "selo": "Pacote",
+      "titulo": "Hipertensão e Diabetes",
+      "subtitulo": "Coração e glicose sob controle",
+      "texto": "Painel para você e seu médico acompanharem pressão, glicose e rins.",
+      "preco": 130,
+      "qtd": "",
+      "exames": [
+        "Hemograma",
+        "Hemoglobina Glicada",
+        "Glicemia",
+        "Triglicerídeos",
+        "PCR Quantitativo",
+        "Sódio",
+        "Potássio",
+        "Colesterol Total",
+        "HDL, LDL e VLDL",
+        "Microalbuminúria",
+        "Ureia",
+        "Creatinina"
+      ],
+      "foto": ""
+    },
+    {
+      "tema": "azul",
+      "selo": "Novembro Azul",
+      "titulo": "Saúde também é coisa de homem!",
+      "subtitulo": "Pacote Novembro Azul",
+      "texto": "Exames que todo homem deveria fazer.",
+      "preco": 200,
+      "qtd": "",
+      "exames": [
+        "PSA total",
+        "PSA livre",
+        "Hemograma completo",
+        "Glicemia de jejum",
+        "Colesterol total, HDL, LDL e VLDL",
+        "Triglicerídeos",
+        "Ureia",
+        "Creatinina",
+        "Testosterona total e livre",
+        "SHBG"
+      ],
+      "foto": ""
+    },
+    {
+      "tema": "rosa",
+      "selo": "Outubro Rosa",
+      "titulo": "Cuidar de você também é prevenção",
+      "subtitulo": "Pacote Outubro Rosa",
+      "texto": "Pacote completo de exames para a saúde da mulher.",
+      "preco": 300,
+      "qtd": "",
+      "exames": [
+        "Hemograma",
+        "Ferritina",
+        "Glicose",
+        "Hemoglobina Glicada",
+        "Perfil lipídico",
+        "TSH e T4 Livre",
+        "Creatinina",
+        "TGO e TGP",
+        "Vitamina D e B12",
+        "Cálcio",
+        "CA 15-3"
+      ],
+      "foto": ""
+    },
+    {
+      "tema": "amarelo",
+      "selo": "Setembro Amarelo",
+      "titulo": "Cuidar é viver",
+      "subtitulo": "Saúde mental também se cuida com exames",
+      "texto": "",
+      "preco": 250,
+      "qtd": "",
+      "exames": [
+        "TSH, T4 Livre e T3",
+        "Cortisol",
+        "Testosterona",
+        "Vitaminas B12, B9 e D",
+        "Ferro e Ferritina",
+        "Hemograma completo",
+        "Glicose",
+        "PCR"
+      ],
+      "foto": ""
+    },
+    {
+      "tema": "verde",
+      "selo": "Exame",
+      "titulo": "Toxicológico",
+      "subtitulo": "Resultado liberado em 48h",
+      "texto": "Precisa do exame toxicológico? Conte com o Laboratório Palma Sola.",
+      "preco": 115,
+      "qtd": "",
+      "exames": [],
+      "foto": ""
+    }
   ],
   "parceiros": [
-    {"nome": "AFM-FB", "area": "Associação dos Funcionários Municipais de Francisco Beltrão", "beneficio": "Atendimento aos associados"},
-    {"nome": "Grupo Inocêncio (Unifas)", "area": "Multiassistência", "beneficio": "Descontos especiais nos exames"},
-    {"nome": "Dr. Rodrigo Cornelli", "area": "Osteopatia e Posturologia", "beneficio": "Desconto para os pacientes"},
-    {"nome": "Odontologia Venâncio Fiametti", "area": "Odontologia", "beneficio": "Cuidado integrado"},
-    {"nome": "Gabrielly Silva", "area": "Nutricionista", "beneficio": "Descontos nos exames"},
-    {"nome": "Luana Malavolta", "area": "Nutricionista", "beneficio": "Descontos nos exames"},
-    {"nome": "Gislene Titon", "area": "Nutricionista em diabetes e emagrecimento", "beneficio": "Descontos nos exames"},
-    {"nome": "PH.D Sports", "area": "Academia", "beneficio": "Até 20% de desconto para alunos"}
+    {
+      "nome": "AFM-FB",
+      "area": "Associação dos Funcionários Municipais de Francisco Beltrão",
+      "beneficio": "Atendimento aos associados"
+    },
+    {
+      "nome": "Grupo Inocêncio (Unifas)",
+      "area": "Multiassistência",
+      "beneficio": "Descontos especiais nos exames"
+    },
+    {
+      "nome": "Dr. Rodrigo Cornelli",
+      "area": "Osteopatia e Posturologia",
+      "beneficio": "Desconto para os pacientes"
+    },
+    {
+      "nome": "Odontologia Venâncio Fiametti",
+      "area": "Odontologia",
+      "beneficio": "Cuidado integrado"
+    },
+    {
+      "nome": "Gabrielly Silva",
+      "area": "Nutricionista",
+      "beneficio": "Descontos nos exames"
+    },
+    {
+      "nome": "Luana Malavolta",
+      "area": "Nutricionista",
+      "beneficio": "Descontos nos exames"
+    },
+    {
+      "nome": "Gislene Titon",
+      "area": "Nutricionista em diabetes e emagrecimento",
+      "beneficio": "Descontos nos exames"
+    },
+    {
+      "nome": "PH.D Sports",
+      "area": "Academia",
+      "beneficio": "Até 20% de desconto para alunos"
+    }
   ],
   "dicas": [
-    {"etiqueta": "Preparo", "titulo": "Jejum de 8h, de 12h ou nenhum jejum?", "texto": "Quem decide o preparo é o exame que você vai fazer. Pergunte para a unidade antes de vir.", "foto": ""},
-    {"etiqueta": "Anemia", "titulo": "Exames de ferro e vitaminas ajudam a diferenciar tipos de anemia", "texto": "Seu organismo fala. Os exames revelam.", "foto": ""},
-    {"etiqueta": "Atenção", "titulo": "Ardência ao urinar? Não ignore os sinais", "texto": "O exame de urina é o primeiro passo para identificar uma infecção urinária.", "foto": ""}
+    {
+      "etiqueta": "Preparo",
+      "titulo": "Jejum de 8h, de 12h ou nenhum jejum?",
+      "texto": "Quem decide o preparo é o exame que você vai fazer. Pergunte para a unidade antes de vir.",
+      "foto": ""
+    },
+    {
+      "etiqueta": "Anemia",
+      "titulo": "Exames de ferro e vitaminas ajudam a diferenciar tipos de anemia",
+      "texto": "Seu organismo fala. Os exames revelam.",
+      "foto": ""
+    },
+    {
+      "etiqueta": "Atenção",
+      "titulo": "Ardência ao urinar? Não ignore os sinais",
+      "texto": "O exame de urina é o primeiro passo para identificar uma infecção urinária.",
+      "foto": ""
+    }
   ]
 }
