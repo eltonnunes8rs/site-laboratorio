@@ -14,24 +14,34 @@
   ],
   "carrossel": [
     {
-      "foto": "",
-      "legenda": "Nossa equipe",
-      "alt": "Equipe do Laboratório Palma Sola"
+      "foto": "unidades/palma-sola.webp",
+      "legenda": "Unidade Palma Sola",
+      "alt": "Fachada do Laboratório Palma Sola em Palma Sola"
     },
     {
-      "foto": "",
-      "legenda": "Coleta com conforto",
-      "alt": "Coleta de exames"
+      "foto": "unidades/flor-da-serra.webp",
+      "legenda": "Unidade Flor da Serra do Sul",
+      "alt": "Fachada do Laboratório Palma Sola em Flor da Serra do Sul"
     },
     {
-      "foto": "",
-      "legenda": "Equipamentos modernos",
-      "alt": "Equipamentos do laboratório"
+      "foto": "unidades/salgado-filho.webp",
+      "legenda": "Unidade Salgado Filho",
+      "alt": "Fachada do Laboratório Palma Sola em Salgado Filho"
     },
     {
-      "foto": "",
-      "legenda": "Nossas unidades",
-      "alt": "Fachada de uma unidade"
+      "foto": "unidades/manfrinopolis.webp",
+      "legenda": "Unidade Manfrinópolis",
+      "alt": "Fachada do Laboratório Palma Sola em Manfrinópolis"
+    },
+    {
+      "foto": "unidades/beltrao-sao-miguel.webp",
+      "legenda": "Unidade F. Beltrão - São Miguel",
+      "alt": "Fachada do Laboratório Palma Sola em Francisco Beltrão - São Miguel"
+    },
+    {
+      "foto": "unidades/beltrao-industrial.webp",
+      "legenda": "Unidade F. Beltrão - Industrial",
+      "alt": "Fachada do Laboratório Palma Sola em Francisco Beltrão - Industrial"
     }
   ],
   "unidades": [
@@ -43,7 +53,7 @@
       "cidade": "Palma Sola",
       "telefone": "(49) 99157-1915",
       "whatsapp": "5549991571915",
-      "foto": ""
+      "foto": "unidades/palma-sola.webp"
     },
     {
       "nome": "Flor da Serra do Sul",
@@ -53,7 +63,7 @@
       "cidade": "Flor da Serra do Sul",
       "telefone": "(46) 98832-2652",
       "whatsapp": "5546988322652",
-      "foto": ""
+      "foto": "unidades/flor-da-serra.webp"
     },
     {
       "nome": "Salgado Filho",
@@ -63,7 +73,7 @@
       "cidade": "Salgado Filho",
       "telefone": "(46) 3564-1396",
       "whatsapp": "",
-      "foto": ""
+      "foto": "unidades/salgado-filho.webp"
     },
     {
       "nome": "Manfrinópolis",
@@ -73,7 +83,7 @@
       "cidade": "Manfrinópolis",
       "telefone": "(46) 98421-0036",
       "whatsapp": "5546984210036",
-      "foto": ""
+      "foto": "unidades/manfrinopolis.webp"
     },
     {
       "nome": "Francisco Beltrão - São Miguel",
@@ -83,7 +93,7 @@
       "cidade": "Francisco Beltrão",
       "telefone": "(46) 98800-5881",
       "whatsapp": "5546988005881",
-      "foto": ""
+      "foto": "unidades/beltrao-sao-miguel.webp"
     },
     {
       "nome": "Capanema",
@@ -103,7 +113,7 @@
       "cidade": "Francisco Beltrão",
       "telefone": "(46) 99135-6543",
       "whatsapp": "5546991356543",
-      "foto": ""
+      "foto": "unidades/beltrao-industrial.webp"
     }
   ],
   "pacotes": [
