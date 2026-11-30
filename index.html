@@ -6,8 +6,9 @@
 <title>Laboratório Palma Sola | Exames laboratoriais em SC e PR</title>
 <meta name="description" content="Laboratório Palma Sola: exames laboratoriais com precisão e atendimento humanizado. Matriz em Palma Sola - SC e unidades no sudoeste do Paraná. Atendemos SUS, convênios e particular.">
 <meta name="theme-color" content="#1C8440">
-<link rel="icon" type="image/svg+xml" href="img/icone.svg">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 :root{
@@ -30,7 +31,8 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .topo{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--borda)}
 .topo .wrap{height:var(--topo);display:flex;align-items:center;gap:24px}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none}
-.marca img{height:48px;width:auto}
+.marca img.selo-mini{height:52px;width:auto}
+.marca img.texto{height:40px;width:auto}
 .marca .selo{width:40px;height:40px;border-radius:11px;background:var(--verde);display:grid;place-items:center}
 .marca .selo svg{width:22px;height:22px;fill:#fff}
 .marca b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--texto-2);font-weight:600;line-height:1.1}
@@ -223,7 +225,7 @@ footer p{font-size:14px;margin:14px 0 0;max-width:360px}
 
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="#inicio"><img src="img/logo-horizontal.svg" alt="Laboratório Palma Sola" width="175" height="48"></a>
+    <a class="marca" href="#inicio" aria-label="Laboratório Palma Sola, início"><img class="selo-mini" src="img/logo-selo-mini.webp" alt="" width="52" height="52"><img class="texto" src="img/logo-texto.svg" alt="Laboratório Palma Sola" width="120" height="40"></a>
     <button class="abre-menu" id="abreMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#i-menu"/></svg></button>
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#inicio">Início</a>
@@ -253,7 +255,7 @@ footer p{font-size:14px;margin:14px 0 0;max-width:360px}
         </div>
       </div>
       <div class="hero-arte" aria-hidden="true">
-        <img class="selo-grande" src="img/logo-selo.svg" alt="">
+        <img class="selo-grande" src="img/logo-selo.webp" alt="Selo do Laboratório Palma Sola" width="640" height="640">
         <div class="flutua f1"><span class="bola" style="background:#E8F3EC;color:var(--verde)"><svg class="i"><use href="#i-escudo"/></svg></span><span>Precisão<small>controle de qualidade</small></span></div>
         <div class="flutua f2"><span class="bola" style="background:#E6F5FE;color:var(--azul)"><svg class="i"><use href="#i-doc"/></svg></span><span>Resultado<small>pela internet</small></span></div>
         <div class="flutua f3"><span class="bola" style="background:#FFF6D6;color:#B58A00"><svg class="i"><use href="#i-maos"/></svg></span><span>Atendimento<small>humanizado</small></span></div>
@@ -334,7 +336,7 @@ footer p{font-size:14px;margin:14px 0 0;max-width:360px}
   <div class="wrap">
     <div class="grade">
       <div>
-        <a class="marca" href="#inicio"><img src="img/logo-horizontal-branco.svg" alt="Laboratório Palma Sola" width="204" height="56" style="height:56px"></a>
+        <a class="marca" href="#inicio" aria-label="Laboratório Palma Sola"><img class="selo-mini" src="img/logo-selo-mini.webp" alt="" width="64" height="64" style="height:64px"><img class="texto" src="img/logo-texto-branco.svg" alt="Laboratório Palma Sola" width="140" height="46" style="height:46px"></a>
         <p>Exames laboratoriais com precisão, confiança e atendimento humanizado. Atendemos SUS, convênios e particular.</p>
       </div>
       <div>
@@ -358,7 +360,7 @@ footer p{font-size:14px;margin:14px 0 0;max-width:360px}
 </footer>
 
 <script>
-var VERSAO = "2026-11-30.4";
+var VERSAO = "2026-11-30.5";
 var ICONES = { gota: "i-gota", check: "i-check", coracao: "i-coracao" };
 var CORES = ["c1", "c2", "c3"];
 
