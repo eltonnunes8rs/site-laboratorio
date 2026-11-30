@@ -57,14 +57,26 @@ def micro():
 def cruz():
     return f'<path fill="{VERDE}" d="M228 160h56v68h68v56h-68v68h-56v-68h-68v-56h68z" rx="6"/>'
 
+def crescente(a1, a2, rin, wmax, pico=0.5, cx=256, cy=256, n=160):
+    out, inn = [], []
+    for k in range(n+1):
+        f = k/n; a = math.radians(a1 + (a2-a1)*f)
+        # espessura: zero nas pontas, máxima no "pico"
+        g = (f/pico) if f <= pico else ((1-f)/(1-pico))
+        w = wmax * math.sin(g*math.pi/2) ** 1.3
+        out.append((cx+(rin+w)*math.cos(a), cy+(rin+w)*math.sin(a)))
+        inn.append((cx+rin*math.cos(a), cy+rin*math.sin(a)))
+    pts = out + inn[::-1]
+    return 'M' + ' L'.join(f'{x:.2f},{y:.2f}' for x,y in pts) + 'Z'
+
 def swoosh(uid):
-    return (f'<defs><mask id="m1{uid}"><rect width="512" height="512" fill="#fff"/><circle cx="286" cy="230" r="228" fill="#000"/></mask>'
-            f'<mask id="m2{uid}"><rect width="512" height="512" fill="#fff"/><circle cx="226" cy="284" r="220" fill="#000"/></mask>'
-            f'<linearGradient id="g1{uid}" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="{ESC}"/><stop offset="1" stop-color="{VERDE}"/></linearGradient>'
-            f'<linearGradient id="g2{uid}" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="{VERDE}"/><stop offset="1" stop-color="{CLARO}"/></linearGradient></defs>'
-            f'<circle cx="256" cy="256" r="250" fill="url(#g1{uid})" mask="url(#m1{uid})"/>'
-            f'<circle cx="256" cy="256" r="238" fill="url(#g2{uid})" mask="url(#m2{uid})"/>'
-            f'<circle cx="256" cy="256" r="216" fill="#fff"/>')
+    # dois arcos separados (não se encostam): escuro à esquerda/baixo, claro em cima/direita
+    escuro = crescente(206, 46, 220, 35, pico=0.42)
+    claro = crescente(250, 382, 220, 26, pico=0.45)
+    return (f'<defs><linearGradient id="g1{uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{VERDE}"/><stop offset="1" stop-color="{ESC}"/></linearGradient>'
+            f'<linearGradient id="g2{uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{CLARO}"/><stop offset="1" stop-color="{VERDE}"/></linearGradient></defs>'
+            f'<circle cx="256" cy="256" r="212" fill="#fff"/>'
+            f'<path d="{escuro}" fill="url(#g1{uid})"/><path d="{claro}" fill="url(#g2{uid})"/>')
 
 def emblema(uid, comDna=True, comTexto=True):
     s = swoosh(uid)
